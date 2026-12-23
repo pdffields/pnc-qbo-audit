@@ -1,0 +1,29 @@
+{
+  "name": "pnc-qbo-audit",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Zero-dependency Node.js CLI to validate PNC Bank QuickBooks .qbo Web Connect files for INTU.BID 6209, OL-222 compliance, duplicate FITIDs, unescaped XML entities, and exact BigInt cent totals.",
+  "bin": {
+    "pnc-qbo-audit": "./cli.mjs"
+  },
+  "scripts": {
+    "test": "node test.mjs"
+  },
+  "keywords": [
+    "pnc",
+    "pnc-bank",
+    "quickbooks",
+    "qbo",
+    "ofx",
+    "accounting",
+    "audit",
+    "cli"
+  ],
+  "author": "PDFFields <ezra@pdffields.com>",
+  "license": "MIT",
+  "homepage": "https://www.pdffields.com/pnc-statement-to-qbo",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/pdffields/pnc-qbo-audit.git"
+  }
+}
